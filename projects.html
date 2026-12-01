@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Technical case studies by Jérémy Hugentobler — 3D Computer Vision, Geometry Processing, Computational Photography, Machine Learning, and Software Systems.">
+  <meta name="author" content="Jérémy Hugentobler">
+  <title>Projects — Jérémy Hugentobler</title>
+
+  <!-- OpenGraph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jeremyhugentobler.github.io/projects.html">
+  <meta property="og:title" content="Projects &amp; Case Studies — Jérémy Hugentobler">
+  <meta property="og:description" content="Technical case studies in 3D CAD reverse engineering, 3D LiDAR deep learning, computational photography, mmWave radar, and software systems.">
+  <meta property="og:image" content="https://jeremyhugentobler.github.io/assets/og-image.jpg">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects &amp; Case Studies — Jérémy Hugentobler">
+  <meta name="twitter:description" content="Technical case studies in 3D CAD reverse engineering, 3D LiDAR deep learning, computational photography, and AI systems.">
+  <meta name="twitter:image" content="https://jeremyhugentobler.github.io/assets/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#stack">Stack</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a href="assets/Jeremy_Hugentobler_CV.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv-link">CV (PDF) ↗</a>
+
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <div class="hero-eyebrow">
+          <div class="wada-rule" aria-hidden="true">
+            <span class="swatch-indigo"></span>
+            <span class="swatch-terracotta"></span>
+            <span class="swatch-celadon"></span>
+          </div>
+          <span class="hero-location">Technical Case Studies · 2024 – 2026</span>
+        </div>
+
+        <h1 class="page-title">Projects &amp; Research</h1>
+        <p class="page-subtitle">
+          Detailed breakdowns of applied research and engineering projects across 3D geometry processing, computer vision, computational photography, and software systems.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by domain">
+          <button class="filter-btn active" data-filter="all">All (8)</button>
+          <button class="filter-btn" data-filter="3d-vision">3D Vision &amp; Geometry</button>
+          <button class="filter-btn" data-filter="graphics">Graphics &amp; Imaging</button>
+          <button class="filter-btn" data-filter="ml">ML &amp; Perception</button>
+          <button class="filter-btn" data-filter="systems">Systems &amp; Data</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="case-study-list">
+
+        <!-- 1. Master Thesis -->
+        <article id="cad-reverse-engineering" class="case-study" data-categories="3d-vision ml">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">3D CAD Reverse Engineering &amp; Generative AI</h2>
+              <div class="case-meta">Master's Thesis · Richemont International SA &amp; EPFL GCL · 2026</div>
+            </div>
+            <div class="case-links">
+              <span class="case-link-note">NDA · Summary Only</span>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Reconstructing high-precision mechanical components from noisy physical 3D scans requires recovering clean, editable parametric gear geometry.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Evaluated state-of-the-art 3D CAD generative architectures on high-precision mechanical components and designed an optimization-based CAD reverse engineering pipeline on 3D point clouds.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Built and delivered a full-stack interactive 3D web application (Three.js &amp; Python) for internal CAD engineers.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">Python, Three.js, Point Clouds, 3D CAD</span>
+          </div>
+        </article>
+
+        <!-- 2. ESO LiDAR Trees -->
+        <article id="lidar-trees" class="case-study" data-categories="3d-vision ml">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">3D LiDAR Tree Species Classification via Transformer Features</h2>
+              <div class="case-meta">Semester Research Project · EPFL ESO Lab · 2025–2026</div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Projecting 3D forest LiDAR scans onto 2D multi-view images loses internal canopy and branching topology. The goal was to classify individual tree species natively in 3D and test whether upstream segmentation transformer representations improve classification.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Built a native 3D pipeline on airborne LiDAR tiles: matched ForestFormer3D segmented instances to ground-truth forestry inventories (15,932 matched trees within a 2.0 m radius) and fused Sparse 3D CNN (SpConv) backbones with Transformer decoder query embeddings.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Engineered scalable 3D voxelization, coordinate matching, and training orchestration on the EPFL SCITAS HPC cluster, evaluating geometric pre-training on FOR-species20K and late-fusion feature attribution.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">PyTorch, SpConv, ForestFormer3D, ALS LiDAR, SCITAS HPC</span>
+          </div>
+        </article>
+
+        <!-- 3. Computational Photography -->
+        <article id="saliency-manipulation" class="case-study" data-categories="graphics">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">Saliency-Driven Image Manipulation &amp; Gradient-Domain Optimization</h2>
+              <div class="case-meta">Computational Photography · EPFL IVRL · 2024</div>
+            </div>
+            <div class="case-links">
+              <a href="https://jeremyhugentobler.github.io/saliency-manipulation/" target="_blank" rel="noopener noreferrer" class="read-more-link">Interactive Benchmark ↗</a>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Shifting human visual attention (enhancing subjects, suppressing distractors, decluttering backgrounds) without haloing or visible seams requires continuous gradient-domain optimization. Mechrez et al. (CVPR 2018) never released their code.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Reverse-engineered and implemented the entire pipeline from scratch: multi-scale Laplacian &amp; Gaussian pyramids, constrained PatchMatch search-and-vote over saliency-thresholded regions, and a matrix-free Conjugate Gradient solver for the Screened Poisson equation.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Benchmarked across 667 COCO images on 4 manipulation tasks and deployed a public interactive web comparison tool to inspect saliency maps and reconstructed outputs side by side.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">Python, OpenCV, SciPy Sparse CG, PatchMatch, Screened Poisson</span>
+          </div>
+        </article>
+
+        <!-- 4. mmWave Radar -->
+        <article id="mmwave-radar" class="case-study" data-categories="3d-vision ml">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">High-Resolution Point Clouds from Cascaded mmWave Radar</h2>
+              <div class="case-meta">Machine Learning Project · EPFL SENS Lab · 2024</div>
+            </div>
+            <div class="case-links">
+              <a href="https://github.com/CS-433/project-2-radarhd" target="_blank" rel="noopener noreferrer" class="read-more-link">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Optical sensors (cameras, LiDAR) degrade in fog, smoke, and darkness, whereas 77 GHz mmWave radar penetrates obscurants but suffers from multipath ghosting and sparse returns compared to LiDAR.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Processed 52 synchronized indoor trajectories from the SLAM-RF dataset (32-chirp range-azimuth conditioning, log-dB normalization, polar alignment with LiDAR occupancy grids) and adapted RadarHD's asymmetric U-Net into a symmetric U-Net architecture.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Evaluated spatial reconstruction fidelity using bidirectional Chamfer distance, systematically analyzing modality gaps between RF specular reflections and laser surface returns.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">PyTorch, U-Net, RF Signal Processing, Chamfer Distance, LiDAR Alignment</span>
+          </div>
+        </article>
+
+        <!-- 5. PatNet -->
+        <article id="patnet" class="case-study" data-categories="graphics ml">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">PatNet: Unsupervised Morphological Discovery in Art History</h2>
+              <div class="case-meta">Digital Humanities &amp; Vision · EPFL DHLAB · 2024</div>
+            </div>
+            <div class="case-links">
+              <a href="https://github.com/JeremyHugentobler/PatNet" target="_blank" rel="noopener noreferrer" class="read-more-link">GitHub ↗</a>
+              <a href="https://fdh.epfl.ch/index.php/Pattern_Networks_in_Art_History" target="_blank" rel="noopener noreferrer" class="read-more-link">EPFL Wiki ↗</a>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Global image retrieval embeddings conflate painterly style, color, and background clutter with figurative posture, preventing automated discovery of shared anatomical motifs across centuries of paintings.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Combined zero-shot prompt segmentation (SAM 3), dual 2D FFT spectral &amp; compression shape-complexity filtering, scale/rotation-invariant Elliptic Fourier Descriptors (EFDs), and DINOv3 ViT-L dense feature correspondence.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Delivered an open-source unsupervised pipeline capable of isolating human figures and retrieving cross-painting postural matches independent of artistic medium or brushwork.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">PyTorch, SAM 3, DINOv3 ViT-L, Elliptic Fourier, 2D FFT</span>
+          </div>
+        </article>
+
+        <!-- 6. Glacier Segmentation -->
+        <article id="glacier-segmentation" class="case-study" data-categories="ml">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">Alpine Glacier Segmentation from Multi-Temporal Satellite Imagery</h2>
+              <div class="case-meta">Earth Observation · EPFL ECEO · 2024</div>
+            </div>
+            <div class="case-links">
+              <a href="https://github.com/corentinsup/IPEO-Project" target="_blank" rel="noopener noreferrer" class="read-more-link">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Classical spectral indices (NDSI) fail to delineate alpine glaciers under rock debris cover, steep topographic shadows, and seasonal snow masks.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Built the geospatial tiling pipeline over Sentinel-2 L2A imagery and GLAMOS vector inventories, comparing U-Net++ against a dynamic ViT decoder built on Earth Observation foundation models (DINOv3 / SAT-493M) with GroupKFold spatial validation.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Authored the core PyTorch training engine, W&amp;B experiment tracking, and SLURM batch scripts for multi-node GPU runs on the EPFL SCITAS cluster.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">PyTorch, DINOv3 / SAT-493M, U-Net++, Sentinel-2, SCITAS SLURM</span>
+          </div>
+        </article>
+
+        <!-- 7. LASTA Android -->
+        <article id="lasta-android" class="case-study" data-categories="systems">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">LASTA: Collaborative Outdoor Activity Discovery Platform</h2>
+              <div class="case-meta">The Software Enterprise (CS-311) · EPFL · 2024</div>
+            </div>
+            <div class="case-links">
+              <a href="https://github.com/LASTA-OUTDOOR/lasta" target="_blank" rel="noopener noreferrer" class="read-more-link">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Alpine outdoor planning is fragmented across route, weather, and social apps, and often fails in backcountry cellular dead zones. Built in a 7-person Scrum team over 9 two-week sprints.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Engineered an Android application in Kotlin and Jetpack Compose following MVVM Clean Architecture with offline caching, CI/CD quality gates (&gt;80% line coverage on SonarCloud), and a self-hosted Linux notification backend for FCM routing.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Shipped a tested 135-file codebase (396 automated tests), and was subsequently appointed Coach &amp; Teaching Assistant for CS-311 for two consecutive years.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">Kotlin, Jetpack Compose, MVVM, CI/CD &amp; SonarCloud, Self-Hosted FCM</span>
+          </div>
+        </article>
+
+        <!-- 8. Applied Data Analysis -->
+        <article id="cinema-names" class="case-study" data-categories="systems ml">
+          <div class="case-header">
+            <div>
+              <h2 class="case-title">Causal Impact of Cinema on Newborn Naming Trends</h2>
+              <div class="case-meta">Applied Data Analysis (CS-401) · EPFL DLAB · 2024</div>
+            </div>
+            <div class="case-links">
+              <a href="https://epfl-ada.github.io/ada-2024-project-dondata2025/" target="_blank" rel="noopener noreferrer" class="read-more-link">Data Story ↗</a>
+              <a href="https://github.com/epfl-ada/ada-2024-project-dondata2025" target="_blank" rel="noopener noreferrer" class="read-more-link">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-col">
+              <h4>Problem &amp; Context</h4>
+              <p>
+                Naive before/after averages on birth registries suffer from reverse causality—films often pick names that are already surging demographically.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Technical Approach</h4>
+              <p>
+                Extracted character names via spaCy NER, harmonized national birth registries (US, UK, FR, NO), and applied Interrupted Time Series (ITS) counterfactual forecasting with Meta Prophet and SARIMA to test for statistically significant structural breaks.
+              </p>
+            </div>
+            <div class="case-col">
+              <h4>Outcome &amp; Engineering</h4>
+              <p>
+                Published an interactive Jekyll &amp; Plotly data story separating genuine cinematic naming shocks from pre-existing demographic trends.
+              </p>
+            </div>
+          </div>
+          <div class="case-footer">
+            <span class="featured-stack">Python, Meta Prophet, SARIMA, spaCy NER, Plotly</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        Jérémy Hugentobler · Lausanne, Switzerland · Swiss Citizen
+      </div>
+      <div class="footer-links">
+        <a href="mailto:jeremydoffey@gmail.com">jeremydoffey@gmail.com</a>
+        <a href="https://github.com/JeremyHugentobler" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/jérémy-hugentobler" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="assets/Jeremy_Hugentobler_CV.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
