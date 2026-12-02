@@ -1,6 +1,8 @@
 # Jérémy Hugentobler
 
-Welcome to my profile! I am a Computer Science graduate student at **EPFL** specializing in signals, images, and interfaces. My work focuses on **computer vision**, **3D reconstruction**, and **spatial computing**, developing robust computational methods to perceive, understand, and model the physical world.
+Welcome to my profile! I am an **EPFL** Computer Science graduate (M.Sc.) focusing on **3D computer vision**, **computer graphics**, **geometry processing**, and **applied machine learning**—turning mathematical models into reliable visual computing and software systems.
+
+**Portfolio:** [jeremyhugentobler.github.io/JeremyHugentobler](https://jeremyhugentobler.github.io/JeremyHugentobler/) · **LinkedIn:** [linkedin.com/in/jérémy-hugentobler](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-hugentobler/) · **Email:** [jeremydoffey@gmail.com](mailto:jeremydoffey@gmail.com)
 
 ---
 
@@ -20,8 +22,8 @@ Welcome to my profile! I am a Computer Science graduate student at **EPFL** spec
   - Engineered a reverse-engineering pipeline reaching sub-micron reconstruction accuracy on noisy physical scans.
   - Built an interactive full-stack 3D visualization tool (Three.js & Python) for automated legacy CAD reconstruction.
 
-- **Multimodal Point Cloud Classification** (*EPFL Earth Sensing and Observation Laboratory*)
-  - Explored multimodal machine learning for tree species classification leveraging 3D LiDAR point clouds and hyperspectral imagery.
+- **3D LiDAR Tree Species Classification** (*EPFL Earth Sensing and Observation Laboratory*)
+  - Investigated whether latent features learned during 3D tree instance segmentation can be reused to improve species classification across 15,900+ Swiss forest LiDAR scans (PyTorch, SpConv).
 
 - **Teaching & Leadership**
   - **Teaching Assistant (EPFL)**: Guided students through ray-tracing and rasterization implementations (*CS-341 Computer Graphics*) and coached software engineering teams (*CS-311 The Software Enterprise*).
@@ -31,5 +33,6 @@ Welcome to my profile! I am a Computer Science graduate student at **EPFL** spec
 
 ### Connect
 
+- **Portfolio**: [jeremyhugentobler.github.io/JeremyHugentobler](https://jeremyhugentobler.github.io/JeremyHugentobler/)
 - **LinkedIn**: [linkedin.com/in/jeremy-hugentobler](https://www.linkedin.com/in/j%C3%A9r%C3%A9my-hugentobler/)
 - **Email**: [jeremydoffey@gmail.com](mailto:jeremydoffey@gmail.com)
